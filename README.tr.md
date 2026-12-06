@@ -12,7 +12,7 @@ Yerel SQLite, AI öğretmen, görsel şema ve uygulamalı öğrenmeyi, bu akış
 
 <p align="center"><strong>Windows x64 · v3.4.271</strong> · <strong>macOS hazırlanıyor.</strong></p>
 
-Düğme, Windows x64 kurucusunun bulunduğu Releases sayfasını açar. İndirmek için GitHub hesabı gerekmez.
+Düğme, Windows x64 kurucusunun bulunduğu Releases sayfasını açar. İndirmek için GitHub hesabı gerekmez. Windows SmartScreen uyarısı gösterirse [Windows güvenlik uyarısı](#windows-güvenlik-uyarısı) bölümüne bakabilirsin.
 
 ![SQL, yerel sonuçlar ve AI açıklamasını bir araya getiren PractiSQL çalışma alanı](docs/showcase/cards/product-overview.tr.png)
 
