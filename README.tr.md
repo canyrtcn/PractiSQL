@@ -64,6 +64,8 @@ Uzun tamamlama modları, devamı belirsiz olmadığında öneriyi genişletir. S
 
 **Hazır dersler her SQL kavramı için bir başlangıç sunar.** Öğrenme yolunu takip et, açıklamayı oku, örnekleri incele ve ayrı bir ders çalışma alanında dene. Yol; seçim, filtreleme, sıralama, JOIN, gruplama ve daha ileri SQL konularını kapsar.
 
+Challenge’lar bu kavramları şema ve örnek kayıtlar içeren odaklı görevlere dönüştürür. Cevaplar üç farklı pratik veri kümesinde kontrol edilir. PDF çalışma notları, ders içeriğini ve SQL gözlemlerini PractiSQL logosu ve maskotuyla birlikte saklayabileceğin bir belgede toplar.
+
 ## SQL’in yapısını çalış
 
 ![Şema gerektirmeyen SQL ifadesi alıştırması](docs/showcase/cards/sql-exercises.tr.png)
